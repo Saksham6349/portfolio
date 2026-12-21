@@ -107,7 +107,7 @@ All content is in plain HTML — just open `portfolio.html` in any editor.
 ## 👤 About
 
 **Saksham Thakur**
-- 🎓 B.Tech CSE @ VIT Vellore (2023–2027) — CGPA 8.7/10
+- 🎓 B.Tech CSE @ VIT Vellore (2023–2027) — CGPA 8.65/10
 - 💼 Ex Full Stack Intern & Team Lead @ UptoSkills
 - 🎨 Design Head, IET Student Chapter VIT
 - 📍 New Delhi, India
