@@ -285,6 +285,7 @@ footer span{color:var(--cyan)}
     <li><button onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">About</button></li>
     <li><button onclick="document.getElementById('experience').scrollIntoView({behavior:'smooth'})">Experience</button></li>
     <li><button onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">Projects</button></li>
+    <li><button onclick="document.getElementById('patent').scrollIntoView({behavior:'smooth'})">Patent</button></li>
     <li><button onclick="document.getElementById('skills').scrollIntoView({behavior:'smooth'})">Skills</button></li>
     <li><button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact</button></li>
   </ul>
@@ -306,6 +307,7 @@ footer span{color:var(--cyan)}
     <li><button onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'});closeMenu()">About</button></li>
     <li><button onclick="document.getElementById('experience').scrollIntoView({behavior:'smooth'});closeMenu()">Experience</button></li>
     <li><button onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'});closeMenu()">Projects</button></li>
+    <li><button onclick="document.getElementById('patent').scrollIntoView({behavior:'smooth'});closeMenu()">Patent</button></li>
     <li><button onclick="document.getElementById('skills').scrollIntoView({behavior:'smooth'});closeMenu()">Skills</button></li>
     <li><button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'});closeMenu()">Contact</button></li>
   </ul>
@@ -397,8 +399,9 @@ footer span{color:var(--cyan)}
         <div class="timeline-role">Backend Developer Intern</div>
         <ul class="timeline-bullets">
           <li>Analyzed and debugged a silent production issue in a <strong>Node.js/Firebase</strong> cron service caused by a Firestore field-name mismatch; restored data integrity across <strong>100+ tracked cases</strong> and unblocked FCM push-notification delivery.</li>
-          <li>Developed and deployed a <strong>Node.js/Express REST API</strong> scraper suite with Tesseract OCR and 6+ automated cron jobs, fully automating case-status tracking across 100+ active cases across <strong>4 legal portals</strong>.</li>
-          <li>Applied <strong>RSA-OAEP + AES-256-GCM</strong> encryption and containerized all microservices with Docker; authored comprehensive technical documentation for each service.</li>
+          <li>Built the <strong>Indian Legal Portal Scraper Suite</strong> &mdash; 4 stateless <strong>Node.js/Express REST API</strong> microservices (District Court, NCLT, NGT &amp; UP RERA) with unified service/controller/routes pattern, session management, <strong>Tesseract OCR</strong> captcha solving, Cheerio/Axios parsing, and <strong>6+ automated cron jobs</strong>.</li>
+          <li>Reverse-engineered legacy <strong>ASP.NET WebForms ViewState</strong>, postbacks, and Base64-encoded payloads for reliable portal integration.</li>
+          <li>Applied <strong>RSA-OAEP + AES-256-GCM</strong> encryption and containerized all microservices with Docker; authored technical documentation that accelerated new-developer onboarding.</li>
         </ul>
       </div>
       <div class="timeline-item">
@@ -423,28 +426,17 @@ footer span{color:var(--cyan)}
     <div class="projects-grid">
       <div class="project-card">
         <div class="project-num">01</div>
-        <div class="project-tag">IoT &middot; ML &middot; Patent</div>
-        <div class="project-name">EchoSense</div>
-        <div class="project-sub">Acoustic Threat Detection &amp; Alert System | Patent Published (R-IPR0004166P) | TRL 5</div>
+        <div class="project-tag">AI Security &middot; LLM &middot; Research</div>
+        <div class="project-name">Prompt-Injection Guard</div>
+        <div class="project-sub">Benchmark &amp; Zero-Trust Defense for LLM Agents</div>
         <ul class="project-bullets">
-          <li>Deployed an on-device <strong>CNN (TensorFlow/Keras)</strong> classifier on ESP32 processing raw audio &rarr; MFCC &rarr; threat category with confidence-score thresholding to suppress false positives.</li>
-          <li>Built a low-latency <strong>FastAPI + WebSocket</strong> backend serving real-time alerts to Flutter mobile clients; patent registered with VIT IPR &amp; Technology Transfer Cell at TRL 5.</li>
+          <li>Balanced benchmark (<strong>392 cases</strong>, 112/112 cells) &amp; hardened defense (<strong>L1 nonce + L3 policy + L4 nh3 sanitizer</strong>) cutting ASR to <strong>0%</strong> on <strong>Qwen2.5-7B</strong> (12% &rarr; 0%) &amp; <strong>3B</strong> (10% &rarr; 0%).</li>
+          <li>Ships a <strong>Chrome MV3 extension (v0.4.3)</strong>, Local Guard watcher, <strong>MCP server</strong>, FastAPI proxy &amp; <strong>201 passing tests</strong> (co-authored with Vaishvi Verma).</li>
         </ul>
-        <button class="project-link" onclick="window.open('https://github.com/Saksham6349','_blank')">GitHub &rarr;</button>
+        <button class="project-link" onclick="window.open('https://github.com/Saksham6349/prompt-injection-benchmark','_blank')">GitHub &rarr;</button>
       </div>
       <div class="project-card">
         <div class="project-num">02</div>
-        <div class="project-tag">Backend &middot; Scraping &middot; Node.js</div>
-        <div class="project-name">Indian Legal Portal Scraper Suite</div>
-        <div class="project-sub">District Court, NCLT, NGT &amp; UP RERA</div>
-        <ul class="project-bullets">
-          <li>Architected <strong>4 stateless Node.js REST API</strong> services with unified service/controller/routes pattern; executed session management, automated captcha solving, and Cheerio/Axios-based HTML parsing.</li>
-          <li>Reverse-engineered <strong>ASP.NET WebForms ViewState</strong> and Base64-encoded payloads; authored technical docs that accelerated new-developer onboarding.</li>
-        </ul>
-        <button class="project-link" onclick="window.open('https://github.com/Saksham6349','_blank')">GitHub &rarr;</button>
-      </div>
-      <div class="project-card">
-        <div class="project-num">03</div>
         <div class="project-tag">AgriTech &middot; AI &middot; SMS</div>
         <div class="project-name">AgriAssist SMS</div>
         <div class="project-sub">Multilingual Farmer Advisory Platform</div>
@@ -453,6 +445,17 @@ footer span{color:var(--cyan)}
           <li>Integrated live <strong>data.gov.in</strong> mandi rates, <strong>Scikit-Learn</strong> crop/soil guidance, and dual Farmer/Admin split (<code>APP_MODE</code>).</li>
         </ul>
         <button class="project-link" onclick="window.open('https://github.com/Saksham6349/AgriAssistSMS','_blank')">GitHub &rarr;</button>
+      </div>
+      <div class="project-card">
+        <div class="project-num">03</div>
+        <div class="project-tag">AI &middot; Video &middot; FFmpeg</div>
+        <div class="project-name">Peakry</div>
+        <div class="project-sub">Multi-User Stream-to-Shorts Engine</div>
+        <ul class="project-bullets">
+          <li>Powered by <strong>RMS audio peak detection</strong> (SciPy), yt-dlp, and direct <strong>FFmpeg</strong> cutting to export clean <strong>9:16 / 16:9 / 1:1</strong> clips with zero watermarks.</li>
+          <li>Built with a <strong>Streamlit</strong> web UI, live progress, trim/rename controls, and <strong>Docker</strong> deployment support.</li>
+        </ul>
+        <button class="project-link" onclick="window.open('https://github.com/Saksham6349/peakry','_blank')">GitHub &rarr;</button>
       </div>
       <div class="project-card">
         <div class="project-num">04</div>
@@ -467,39 +470,6 @@ footer span{color:var(--cyan)}
       </div>
       <div class="project-card">
         <div class="project-num">05</div>
-        <div class="project-tag">AI &middot; Video &middot; GPU</div>
-        <div class="project-name">Peakry</div>
-        <div class="project-sub">Multi-User Stream-to-Shorts Engine</div>
-        <ul class="project-bullets">
-          <li>Powered by <strong>RMS audio peak detection</strong> (SciPy), yt-dlp, and direct <strong>FFmpeg</strong> cutting to export clean <strong>9:16 / 16:9 / 1:1</strong> clips with zero watermarks.</li>
-          <li>Built with a <strong>Streamlit</strong> web UI, live progress, trim/rename controls, and <strong>Docker</strong> deployment support.</li>
-        </ul>
-        <button class="project-link" onclick="window.open('https://github.com/Saksham6349/peakry','_blank')">GitHub &rarr;</button>
-      </div>
-      <div class="project-card">
-        <div class="project-num">06</div>
-        <div class="project-tag">AI Security &middot; LLM &middot; Research</div>
-        <div class="project-name">Prompt-Injection Guard</div>
-        <div class="project-sub">Benchmark &amp; Zero-Trust Defense for LLM Agents</div>
-        <ul class="project-bullets">
-          <li>Balanced benchmark (<strong>392 cases</strong>, 112/112 cells) &amp; hardened defense (<strong>L1 nonce + L3 policy + L4 nh3 sanitizer</strong>) cutting ASR to <strong>0%</strong> on <strong>Qwen2.5-7B</strong> (12% &rarr; 0%) &amp; <strong>3B</strong> (10% &rarr; 0%).</li>
-          <li>Ships a <strong>Chrome MV3 extension (v0.4.3)</strong>, Local Guard watcher, <strong>MCP server</strong>, FastAPI proxy &amp; <strong>201 passing tests</strong> (co-authored with Vaishvi Verma).</li>
-        </ul>
-        <button class="project-link" onclick="window.open('https://github.com/Saksham6349/prompt-injection-benchmark','_blank')">GitHub &rarr;</button>
-      </div>
-      <div class="project-card">
-        <div class="project-num">07</div>
-        <div class="project-tag">Backend &middot; FastAPI &middot; Docker</div>
-        <div class="project-name">MEDPRO</div>
-        <div class="project-sub">Async FFmpeg Media Processor</div>
-        <ul class="project-bullets">
-          <li>Full-stack media processing app powered by <strong>FastAPI + FFmpeg</strong> supporting H.264 compression, thumbnail extraction, MP3 audio export, and media analysis.</li>
-          <li>Built with a non-blocking <strong>async job queue</strong>, live progress UI, and Dockerized deployment on Railway.</li>
-        </ul>
-        <button class="project-link" onclick="window.open('https://github.com/Saksham6349/medpro','_blank')">GitHub &rarr;</button>
-      </div>
-      <div class="project-card">
-        <div class="project-num">08</div>
         <div class="project-tag">IoT &middot; ESP32 &middot; Alerts</div>
         <div class="project-name">IoT Predictive Maintenance</div>
         <div class="project-sub">Vibration &amp; Temperature Monitoring System</div>
@@ -510,7 +480,18 @@ footer span{color:var(--cyan)}
         <button class="project-link" onclick="window.open('https://github.com/Saksham6349/iot-predictive-maintenance','_blank')">GitHub &rarr;</button>
       </div>
       <div class="project-card">
-        <div class="project-num">09</div>
+        <div class="project-num">06</div>
+        <div class="project-tag">Backend &middot; FastAPI &middot; Docker</div>
+        <div class="project-name">MEDPRO</div>
+        <div class="project-sub">Async FFmpeg Media Processor</div>
+        <ul class="project-bullets">
+          <li>Full-stack media processing app powered by <strong>FastAPI + FFmpeg</strong> supporting H.264 compression, thumbnail extraction, MP3 audio export, and media analysis.</li>
+          <li>Built with a non-blocking <strong>async job queue</strong>, live progress UI, and Dockerized full-stack deployment.</li>
+        </ul>
+        <button class="project-link" onclick="window.open('https://github.com/Saksham6349/medpro','_blank')">GitHub &rarr;</button>
+      </div>
+      <div class="project-card">
+        <div class="project-num">07</div>
         <div class="project-tag">EdTech &middot; AI &middot; Full Stack</div>
         <div class="project-name">AI StudyBuddy</div>
         <div class="project-sub">Intelligent Learning Platform</div>
@@ -520,6 +501,23 @@ footer span{color:var(--cyan)}
         </ul>
         <button class="project-link" onclick="window.open('https://github.com/Saksham6349/AI-Study-Buddy','_blank')">GitHub &rarr;</button>
       </div>
+    </div>
+  </section>
+
+  <!-- PATENT -->
+  <section id="patent">
+    <div class="section-header">
+      <p class="section-label">Intellectual Property</p>
+      <h2 class="section-title">Published <span>Patent</span></h2>
+    </div>
+    <div class="leadership-card">
+      <div class="timeline-date">Patent ID: R-IPR0004166P &middot; TRL 5</div>
+      <div class="timeline-company">EchoSense</div>
+      <div class="timeline-role">Acoustic Threat Detection &amp; Alert System &middot; IoT &middot; ML &middot; Patent Published</div>
+      <ul class="timeline-bullets">
+        <li>Deployed an on-device <strong>CNN (TensorFlow/Keras)</strong> classifier on <strong>ESP32</strong> processing raw audio &rarr; MFCC &rarr; threat category with confidence-score thresholding to suppress false positives.</li>
+        <li>Built a low-latency <strong>FastAPI + WebSocket</strong> backend serving real-time alerts to <strong>Flutter</strong> mobile clients; patent published via <strong>VIT IPR &amp; Technology Transfer Cell</strong> at TRL 5.</li>
+      </ul>
     </div>
   </section>
 
